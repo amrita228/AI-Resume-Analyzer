@@ -1,0 +1,13 @@
+streamlit==1.12.2
+pandas==1.4.4
+numpy==1.23.2
+PyMySQL==1.0.2
+plotly==5.10.0
+geopy==2.2.0
+geocoder==1.38.1
+nltk==3.7
+pyresparser==1.0.6
+pdfminer3==2018.12.3
+spacy==2.3.5
+streamlit-tags==1.2.8
+Pillow==9.2.0
